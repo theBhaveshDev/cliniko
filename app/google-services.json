@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "892113154569",
+    "project_id": "cliniko-72756",
+    "storage_bucket": "cliniko-72756.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:892113154569:android:d923981c23715be4a13ed8",
+        "android_client_info": {
+          "package_name": "com.cliniko.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCXF0_Mvp_E8cKROVVUU0r4yrEahIHhKek"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
